@@ -19,6 +19,8 @@ Undergraduate students, teaching assistants, and course instructors.
 - Easier onboarding for students joining a course late.
 - # Team Contributions
 
-| Member | GitHub Username | Branch | PR | 
+# Team Contributions
+
+| Member | GitHub Username | Branch | PR | Contribution Summary |
 | --- | --- | --- | --- | --- |
-| Mariam Mostafa Elsayed Saleh | `maryammostafaaa0` | `solo-booking-docs` | PR #1 |
+| Mariam Mostafa Elsayed Saleh | @maryammostafaaa0 | solo-booking-docs | PR #1 | Completed solo; created repo, wrote docs, opened and merged PR #1. |
