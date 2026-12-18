@@ -2,7 +2,7 @@
 # Cloud Campus Course Hub
 
 ## Problem
-Students currently scatter lecture slides, lab notes, and recordings across chats, emails, and personal drives. Finding the latest version before exams wastes time and leads to outdated study materials.
+Students and university staff sometimes face difficulties finding available rooms or borrowing equipment for academic activities. The traditional booking process may involve contacting different departments, waiting for confirmations, or dealing with scheduling conflicts. This can waste time and make resource management less organized.
 
 ## Proposed Idea
 - Centralize course materials in one structured cloud folder hierarchy per semester and course.
