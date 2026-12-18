@@ -14,9 +14,11 @@ Students and university staff sometimes face difficulties finding available room
 Undergraduate students, teaching assistants, and course instructors.
 
 ## Benefits
-- Faster access to current lecture notes and lab sheets.
-- Fewer duplicate or conflicting file versions.
-- Easier onboarding for students joining a course late.
+Time Efficiency: Reduces the time spent searching for available resources and making booking arrangements.
+
+Better Organization: Keeps booking requests and availability information in one centralized place.
+
+Resource Management: Helps reduce scheduling conflicts and makes better use of university facilities.
 - # Team Contributions
 
 # Team Contributions
